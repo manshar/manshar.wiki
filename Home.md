@@ -1,7 +1,13 @@
 Welcome to Manshar wiki!
 > Note: Some of the documentation might be outdated, if you find something weird let us know by commenting in the documents!
 
-# Table of Content
+# Contribution Guide
+
+### Preparing the environment
+* [Contributing to Manshar](https://github.com/manshar/manshar/blob/master/CONTRIBUTING.md)
+* [Installing Postgres, NodeJS, and PhantomJS]()
+
+### Documentation and Design
 * [All Manshar Documents](https://drive.google.com/open?id=0B9qF9jxAyahXZnQ4T2xrODV3UUU&authuser=0)
 * [Manshar Mocks and Designs](https://drive.google.com/open?id=0B9qF9jxAyahXTzhxUmEyRTMwOVk&authuser=0)
 * [Manshar Presentation](https://drive.google.com/open?id=1dSel6SFpxB3jWACxkBlPxXJeNnv0d5Y06xMjOnbbXLg&authuser=0) - Read speakers note along.
