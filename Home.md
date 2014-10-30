@@ -5,7 +5,7 @@ Welcome to Manshar wiki!
 
 ### Preparing the environment
 * [Contributing to Manshar](https://github.com/manshar/manshar/blob/master/CONTRIBUTING.md)
-* [Installing Postgres, NodeJS, and PhantomJS]()
+* [Installing Postgres, NodeJS, and PhantomJS](https://github.com/manshar/manshar/wiki/Installing-Postgres,-NodeJS,-and-PhantomJS)
 
 ### Documentation and Design
 * [All Manshar Documents](https://drive.google.com/open?id=0B9qF9jxAyahXZnQ4T2xrODV3UUU&authuser=0)
