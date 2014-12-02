@@ -29,6 +29,6 @@ The plan for the project is set by the project initiator and the final decision 
 ## Contribution
 Anyone who believes in making the creation of Arabic content easier by providing the simplest tools to create that content, can and is encouraged to make contributions to manshar. If you are not a developer you can check out our website [www.manshar.org](www.manshar.org) for more information on how to contribute to the project without having to write code. 
 
-As for developers and techies, you can go ahead and check out our [issue tracker](https://www.pivotaltracker.com/n/projects/985678) and ask to be assigned a specific task, then follow our [contribution](https://github.com/manshar/manshar/blob/master/CONTRIBUTING.md) and style guides to follow up with the task you chose. 
+As for developers and techies, you can go ahead and check out our [issue tracker](https://www.pivotaltracker.com/n/projects/985678) and ask to be assigned a specific task, then follow our [contribution](https://github.com/manshar/manshar/blob/master/CONTRIBUTING.md) and [style guides](https://github.com/manshar/manshar/wiki/Style-Guide) to follow up with the task you chose. 
 
 **If you have any questions about the project please send us an email on [manshar’s mailing list](https://groups.google.com/d/forum/manshar-core). We’d appreciate it if you first made sure to check the group discussions to prevent having duplicated topics and questions.**
