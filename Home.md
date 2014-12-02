@@ -4,6 +4,7 @@ Welcome to Manshar wiki!
 # Contribution Guide
 
 ### Preparing the environment
+* Check out our [Governance Model](https://github.com/manshar/manshar/wiki/Governance-Model)
 * [Contributing to Manshar](https://github.com/manshar/manshar/blob/master/CONTRIBUTING.md)
 * [Installing Postgres, NodeJS, and PhantomJS](https://github.com/manshar/manshar/wiki/Installing-Postgres,-NodeJS,-and-PhantomJS)
 * Follow [the style guide](https://github.com/manshar/manshar/wiki/Style-Guide)
