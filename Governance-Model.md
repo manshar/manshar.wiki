@@ -27,7 +27,7 @@ Contributors engage with Manshar through our [mailing list](https://groups.googl
 ## Decision Making
 The plan for the project is set by the project initiator and the final decision goes to him. However, the community can object or suggest anything at anytime and it’s the project initiator’s duty and responsibility to answer to these concerns and adapt to them as he finds it fits the project mission and goals. 
 ## Contribution
-Anyone who believes in making the creation of Arabic content easier by providing the simplest tools to create that content, can and is encouraged to make contributions to manshar. If you are not a developer you can check out our website [www.manshar.org](www.manshar.org) for more information on how to contribute to the project without having to write code. 
+Anyone who believes in making the creation of Arabic content easier by providing the simplest tools to create that content, can and is encouraged to make contributions to manshar. If you are not a developer you can check out our website [www.manshar.org](http://www.manshar.org) for more information on how to contribute to the project without having to write code. 
 
 As for developers and techies, you can go ahead and check out our [issue tracker](https://www.pivotaltracker.com/n/projects/985678) and ask to be assigned a specific task, then follow our [contribution](https://github.com/manshar/manshar/blob/master/CONTRIBUTING.md) and [style guides](https://github.com/manshar/manshar/wiki/Style-Guide) to follow up with the task you chose. 
 
