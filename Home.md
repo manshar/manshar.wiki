@@ -8,7 +8,9 @@ Welcome to Manshar wiki!
 * [Installing Postgres, NodeJS, and PhantomJS](https://github.com/manshar/manshar/wiki/Installing-Postgres,-NodeJS,-and-PhantomJS)
 * Follow [the style guide](https://github.com/manshar/manshar/wiki/Style-Guide)
 
-### Documentation and Design
+***
+
+**You can find all the Documentation and Design docs that were and are generated during the building process of Manshar here:**
 * [All Manshar Documents](https://drive.google.com/open?id=0B9qF9jxAyahXZnQ4T2xrODV3UUU&authuser=0)
 * [Manshar Mocks and Designs](https://drive.google.com/open?id=0B9qF9jxAyahXTzhxUmEyRTMwOVk&authuser=0)
 * [Manshar Presentation](https://drive.google.com/open?id=1dSel6SFpxB3jWACxkBlPxXJeNnv0d5Y06xMjOnbbXLg&authuser=0) - Read speakers note along.
