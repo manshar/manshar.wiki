@@ -1,0 +1,44 @@
+#Adding a feature to Manshar
+
+
+## HowTo keep in sync your git repository for Manshar
+
+We recommend you to add `manshar/manshar` as upstream
+
+```sh
+git remote add upstream https://github.com/manshar/manshar.git
+
+git fetch upstream
+
+git merge upstream/master
+```
+
+## HowTo add a feature to Manshar
+
+> Before that, **\*try*** to have your repository synced.
+
+Let's say you want to contribute to XYZ feature, for your local repository create a branch for this feature
+
+```sh
+# you are on master
+
+git branch xyz
+
+git checkout xyz
+```
+
+After implementing the feature and its test cases, push it to your github account
+
+If your edits touch the web-client code, make sure to also run ```grunt``` to build the web-client. And make sure
+it builds successfully without errors or jshints warnings (try to fix jshints warnings).
+
+
+```sh
+git add .
+
+git commit -m "feature XYZ"
+
+git push origin xyz
+```
+
+Then open a pull request so we get notified for the feature you've implemented.
