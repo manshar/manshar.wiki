@@ -1,7 +1,7 @@
 #Adding a feature to Manshar
+***Make sure you assign yourself or ask to be assigned the task of implementing the feature of your choice first before starting to code. You can find the full list of features and bugs on our [issue tracker](https://www.pivotaltracker.com/n/projects/985678)***
 
-
-## HowTo keep in sync your git repository for Manshar
+## Stay in sync your git repository for Manshar
 
 We recommend you to add `manshar/manshar` as upstream
 
