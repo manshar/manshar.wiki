@@ -1,4 +1,3 @@
-#Adding a feature to Manshar
 ***Make sure you assign yourself or ask to be assigned the task of implementing the feature of your choice first before starting to code. You can find the full list of features and bugs on our [issue tracker](https://www.pivotaltracker.com/n/projects/985678)***
 
 ## Stay in sync your git repository for Manshar
@@ -15,7 +14,7 @@ git merge upstream/master
 
 ## HowTo add a feature to Manshar
 
-> Before that, **\*try*** to have your repository synced.
+**Make sure to follow the instructions in the [Git Workflow](https://github.com/manshar/manshar/wiki/Git-Workflow) page.**
 
 Let's say you want to contribute to XYZ feature, for your local repository create a branch for this feature
 
