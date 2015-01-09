@@ -13,7 +13,7 @@ The current [project structure](https://github.com/manshar/manshar/wiki/Project-
 * [Installing Postgres, NodeJS, and PhantomJS](https://github.com/manshar/manshar/wiki/Installing-Postgres,-NodeJS,-and-PhantomJS)
 * [Running the app](https://github.com/manshar/manshar/wiki/Running-the-app)
 * Choose a task from our [issue tracker](https://www.pivotaltracker.com/n/projects/985678)
-* Follow [the style guide](https://github.com/manshar/manshar/wiki/Style-Guide) and [Git Workflow](https://github.com/manshar/manshar/wiki/Git-Workflow)instructions
+* Follow [the style guide](https://github.com/manshar/manshar/wiki/Style-Guide) and [Git Workflow](https://github.com/manshar/manshar/wiki/Git-Workflow) instructions
 * [Adding a feature to Manshar](https://github.com/manshar/manshar/wiki/Adding-a-feature-to-Manshar)
 
 ---
