@@ -1,5 +1,3 @@
-#Running the app
-
 ### Running the backend
 ```sh
 cd backend
