@@ -1,4 +1,4 @@
-We are using [Postgres][Postgres] as a database management system, and [PhantomJS][PhantomJS] as a part of testing the javascript application. In this document you will find the instructions for installing them besides [NodeJS][NodeJS].
+We are using [Postgres][Postgres] data base, and [PhantomJS][PhantomJS] as a part of testing the javascript application. In this document you will find the instructions for installing them besides [NodeJS][NodeJS].
 
 ####Table of contents:
 * [OS X users](#OSX)
@@ -68,7 +68,7 @@ For example, if you're using a 64-bit architecture:
 $ wget https://phantomjs.googlecode.com/files/phantomjs-1.9.2-linux-x86_64.tar.bz2
 $ tar xvjf phantomjs-1.9.2-linux-x86_64.tar.bz2
 $ cd phantomjs-1.9.2-linux-x86_64
-$ ln -sf `pwd`/bin/phantomjs /usr/local/bin/phantomjs
+$ sudo ln -sf `pwd`/bin/phantomjs /usr/local/bin/phantomjs
 ```
 
 
