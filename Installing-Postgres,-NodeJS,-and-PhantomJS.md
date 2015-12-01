@@ -61,6 +61,10 @@ Or if you're using a different Linux distribution, you can follow the instructio
 
 <a name="Ubuntu-Phantom"></a>
 ###Install PhantomJS
+Recommended: follow these steps: ```https://gist.github.com/julionc/7476620```
+
+or
+
 Use ```wget``` to fetch the correct package from [here](http://phantomjs.org/download.html).  
 
 For example, if you're using a 64-bit architecture:
