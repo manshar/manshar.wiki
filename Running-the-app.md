@@ -9,7 +9,7 @@ rails s
 ```sh
 cd web-client
 
-grunt serve
+gulp
 ```
 
 ### Run tests
@@ -25,14 +25,6 @@ Web-client tests
 cd web-client
 
 # This will also show you the test coverage
-grunt test
-```
-
-If you want to dive deeper into the code coverage to see what is not covered, you can run the following command and go to (manshar/web-client/coverage/) folder and copy paste the folder name after the localhost:5555 that opened
-```s
-grunt coverage
-```
-You'll end up with something like: 
-```s
-localhost:5555/PhantomJS 1.9.2 (Mac OS X)
+# TODO(mkhatib): Implement gulp test task.
+gulp test
 ```
