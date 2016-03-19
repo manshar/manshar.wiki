@@ -54,7 +54,7 @@ For Images (backend) CDN you’d need to update an Environment Variable on your 
 For Static Assets (frontend) you’d need to build your Web Client and pass the CDN distribution domain you created for it.
 
 ```sh
-grunt build --cdn-base=mycdndomain.cloudfront.com
+gulp build:production --cdn-base=mycdndomain.cloudfront.com
 ```
 
 This will make sure your web client knows where to serve the static assets from. If you don’t provide --cdn-base flag when building your web client your static assets will still be server from your web client server but won’t be cached in a CDN. It’s recommended to use a CDN to optimize your app for faster delivery.
