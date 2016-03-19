@@ -64,7 +64,7 @@ angular.module('webClientApp')
 * Match the naming convention we’re already using in Manshar (e.g. file names...etc). Thought this might change as we progress look for what’s already there when in doubt what to call a function or a file
 * Always run `gulp lint` before send a pull request to make sure your code doesn’t have any lint errors
 * Write unit tests for your code
-* Run grunt test to make sure test passes
+* Run gulp test to make sure test passes
 
 ## Stylesheets
 * Read [Github Stylesheet Style Guide](https://github.com/styleguide/css)
