@@ -23,7 +23,7 @@ Always use double-quotes.
 ## Javascript
 * Read [AngularJS best practices](https://github.com/angular/angular.js/wiki/Best-Practices)
 * Add new packages needed for development using npm install
-`$ npm install grunt-contrib-jshint --save-dev`
+`$ npm install gulp-eslint --save-dev`
 * Add new libraries needed for the app using bower install (e.g. bower install angular-route)
 `$ bower install angular-route --save`
 * Use Directives whenever you need access to or manipulate DOM
@@ -62,7 +62,7 @@ angular.module('webClientApp')
 * Always use single-quotes
 * Always use [Strict Mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
 * Match the naming convention we’re already using in Manshar (e.g. file names...etc). Thought this might change as we progress look for what’s already there when in doubt what to call a function or a file
-* Always run grunt jshint:all before send a pull request to make sure your code doesn’t have any lint errors
+* Always run `gulp lint` before send a pull request to make sure your code doesn’t have any lint errors
 * Write unit tests for your code
 * Run grunt test to make sure test passes
 
@@ -93,7 +93,7 @@ angular.module('webClientApp')
   }
 }
 ```
-* Always run grunt jshint:all before send a pull request to make sure your code doesn’t have any lint errors
+* Always run `gulp lint` before send a pull request to make sure your code doesn’t have any lint errors
 
 ## Ruby
 Moving forward we’ll be using [Github Ruby Style guide](https://github.com/styleguide/ruby) as a reference.
