@@ -14,7 +14,7 @@ bower install
 Run 
 
 ```sh
-grunt serve --api-host=api-dev.manshar.com
+gulp --api-host=api-dev.manshar.com
 ```
 
 This will launch your local instance of web-client but it would be communicating with a remote backend instance. We might cleanup the remote backend dev instance every once in awhile, don't use it to store permanent data.
